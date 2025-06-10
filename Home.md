@@ -2,14 +2,6 @@
 
 Welcome to the **LobbyItems** plugin wiki! This plugin provides customizable lobby cosmetics for Minecraft servers, including grappling hooks, double jump, and elytra boost functionality.
 
-## Table of Contents
-
-- [[Installation](https://claude.ai/chat/7a0751bf-6592-4a7d-9a1e-7b8a7fec97b4#installation)](#installation)
-- [[Configuration](https://claude.ai/chat/7a0751bf-6592-4a7d-9a1e-7b8a7fec97b4#configuration)](#configuration)
-- [[Commands & Permissions](https://claude.ai/chat/7a0751bf-6592-4a7d-9a1e-7b8a7fec97b4#commands--permissions)](#commands--permissions)
-- [[Features](https://claude.ai/chat/7a0751bf-6592-4a7d-9a1e-7b8a7fec97b4#features)](#features)
-
----
 
 ## Installation
 
