@@ -10,7 +10,7 @@ Welcome to the **LobbyItems** plugin wiki! This plugin provides customizable lob
 - **Java Version**: 8+
 
 ### Setup
-1. Download the latest release from the [[Releases](https://claude.ai/releases)](../../releases) page
+1. Download the latest release from the [[Releases](https://modrinth.com/plugin/lobbyitems)](../../releases) page
 2. Place the `.jar` file in your server's `plugins` folder
 3. Restart your server
 4. Configure the plugin in `plugins/LobbyItems/config.yml`
